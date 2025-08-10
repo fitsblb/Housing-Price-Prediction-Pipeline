@@ -1,0 +1,6 @@
+# Migration files  
+fix_paths.py  
+setup_new_repo.bat  
+MIGRATION_GUIDE.md  
+.ipynb_checkpoints/  
+.virtual_documents/ 
